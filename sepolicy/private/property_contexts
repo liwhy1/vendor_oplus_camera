@@ -1,0 +1,5 @@
+oplus.debug.nvram.enable                                        u:object_r:exported_system_prop:s0
+persist.sys.camera.log.scene                                    u:object_r:exported_system_prop:s0
+oplus.camera.                                                   u:object_r:exported_system_prop:s0
+oplus.video.beauty.                                             u:object_r:exported_system_prop:s0
+oplus.video.beauty.com.tencent.mm                               u:object_r:exported_system_prop:s0

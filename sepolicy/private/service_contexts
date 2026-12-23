@@ -1,0 +1,8 @@
+# OSENSE
+osensemanager                                               u:object_r:osense_service:s0
+
+# Compatibility
+app_compatibility                                           u:object_r:app_compatibility_service:s0
+
+# ResourceManager
+OplusResourceManagerService                                 u:object_r:oplus_resource_manager_service:s0

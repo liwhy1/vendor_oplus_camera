@@ -1,0 +1,3 @@
+get_prop(cameraserver, vendor_oplus_prop)
+allow cameraserver hal_performance_oplus_hwservice:hwservice_manager find;
+binder_call(cameraserver, hal_performance_oplus)
