@@ -624,6 +624,7 @@ PRODUCT_PACKAGES += \
     libskjpegencoderextimpl \
     libstblur_api \
     libstblur_capture_api \
+    libstdc++_vendor \
     libstface_fd_api \
     libstfaceunlockppl \
     libstfd_mobile_api \

@@ -31,6 +31,14 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_odm_suffix,
 }
 
+blob_fixups: blob_fixups_user_type = {
+    ('odm/lib64/libCOppLceTonemapAPI.so',
+    'odm/lib64/libadsprpc.so',
+    'vendor/lib64/libadsprpc.so',
+    'vendor/lib64/libcdsprpc.so'): blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+}  # fmt: skip
+
 module = ExtractUtilsModule(
     'camera',
     'oplus',

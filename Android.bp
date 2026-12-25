@@ -3559,7 +3559,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libm",
-                "libstdc++",
+                "libstdc++_vendor",
                 "libc",
             ],
         },
@@ -3584,7 +3584,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libm",
-                "libstdc++",
+                "libstdc++_vendor",
                 "libc",
             ],
         },
@@ -3749,7 +3749,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libm",
-                "libstdc++",
+                "libstdc++_vendor",
                 "libc",
             ],
         },
