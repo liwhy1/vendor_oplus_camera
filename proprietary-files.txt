@@ -1,6 +1,6 @@
 # OnePlus Camera 3.506.200 dependencies from denniz.
 my_product/app/OplusCamera/OplusCamera.apk:system_ext/priv-app/OplusCamera/OplusCamera.apk
-my_product/etc/camera/calibrationCfg.xml:product/etc/camera/calibrationCfg.xml
+my_product/etc/camera/calibrationCfg.xml:product/etc/camera/calibrationCfg.xml|59fbced0dc44e88b89fa329e35b8d2cfa2338a1a
 my_product/etc/camera/engineer_camera_config:product/etc/camera/engineer_camera_config
 my_product/etc/camera/inputparam.xml:product/etc/camera/inputparam.xml
 my_product/etc/camera/merged_model:product/etc/camera/merged_model
