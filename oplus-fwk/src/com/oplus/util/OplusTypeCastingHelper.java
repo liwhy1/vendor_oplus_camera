@@ -8,6 +8,9 @@ public class OplusTypeCastingHelper {
         if (clazz != null && clazz.isInstance(obj)) {
             return clazz.cast(obj);
         }
+        if (clazz == android.content.res.OplusBaseConfiguration.class) {
+            return clazz.cast(new android.content.res.OplusBaseConfiguration());
+        }
         return null;
     }
 }
