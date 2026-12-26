@@ -4324,6 +4324,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     device_specific: true,
+    allow_undefined_symbols: true,
 }
 
 cc_prebuilt_library_shared {
