@@ -523,6 +523,7 @@ PRODUCT_PACKAGES += \
     libXDocProcessSDK \
     libXDocProcessSDK-jni \
     libYTCommon \
+    libYTCommon_odm \
     lib_rectify \
     libadsprpc \
     libadsprpc_odm \

@@ -831,7 +831,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libdl",
                 "liblog",
-                "libYTCommon",
+                "libYTCommon_odm",
                 "libEGL",
                 "libGLESv3",
                 "libc",
@@ -869,6 +869,32 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libYTCommon_odm",
+    owner: "oplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libYTCommon_odm.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libz",
+                "libm",
+                "libstdc++_vendor",
+                "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -3494,7 +3520,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libXDocProcessSDK",
-                "libYTCommon",
+                "libYTCommon_odm",
                 "libGLESv3",
                 "libEGL",
                 "libm",
