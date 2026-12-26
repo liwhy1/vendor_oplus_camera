@@ -454,6 +454,7 @@ PRODUCT_COPY_FILES += \
     vendor/oplus/camera/proprietary/product/etc/camera/inputparam.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/camera/inputparam.xml \
     vendor/oplus/camera/proprietary/product/etc/camera/merged_model:$(TARGET_COPY_OUT_PRODUCT)/etc/camera/merged_model \
     vendor/oplus/camera/proprietary/product/etc/default-permissions/oplus_camera_default_grant_permissions_list.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/oplus_camera_default_grant_permissions_list.xml \
+    vendor/oplus/camera/proprietary/system/etc/permissions/APU_SYS.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/APU_SYS.xml \
     vendor/oplus/camera/proprietary/system/etc/sysconfig/hiddenapi-package-whitelist-oplus-camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/hiddenapi-package-whitelist-oplus-camera.xml \
     vendor/oplus/camera/proprietary/system_ext/etc/Multimedia_Daemon_List.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/Multimedia_Daemon_List.xml \
     vendor/oplus/camera/proprietary/system_ext/etc/permissions/com.oplus.camera.unit.sdk_product.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.oplus.camera.unit.sdk_product.xml \

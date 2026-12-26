@@ -578,6 +578,7 @@ odm/lib64/libstfd_mobile_api.so
 odm/lib64/libvideoautozoom.arcsoft.so;DISABLE_CHECKELF
 odm/lib64/libwatermark_photo.so
 product/etc/default-permissions/oplus_camera_default_grant_permissions_list.xml
+system/etc/permissions/APU_SYS.xml
 system/etc/sysconfig/hiddenapi-package-whitelist-oplus-camera.xml
 system/system/framework/oplus-support-wrapper.jar:system/framework/oplus-support-wrapper.jar
 system/system/lib64/libJpegOal.so:system/lib64/libJpegOal.so
