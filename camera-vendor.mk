@@ -463,6 +463,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     OplusAppPlatform \
     OplusCamera \
+    OplusGallery \
     com.oplus.camera.unit.sdk \
     com.oplus.camera.unit.sdk.adapter \
     lib2DSlender \

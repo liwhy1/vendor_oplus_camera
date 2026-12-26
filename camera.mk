@@ -11,6 +11,7 @@ PRODUCT_PACKAGES += \
     oplus-support-wrapper \
     orms_core_config \
     OplusCamera \
+    OplusGallery \
     OplusAppPlatform
 
 PRODUCT_BOOT_JARS += \
