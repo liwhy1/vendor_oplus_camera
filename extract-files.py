@@ -37,6 +37,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libadsprpc.so',
     'vendor/lib64/libcdsprpc.so'): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    'odm/lib64/liboplusblur_capture_api.so': blob_fixup()
+        .sig_replace('68 7E 14 1B 00 7D 40 93', '68 7E 14 1B 00 01 01 91')
+        .sig_replace('00 7D 09 9B', '00 25 09 9B'),
     ('odm/lib64/libAncHumBokehPost.so',
     'odm/lib64/libAncHumBokeh.so',
     'odm/lib64/libAncHumVideoBasePost.so',
